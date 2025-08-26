@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    display: flex;
+    justify-content: center;
+    background: rgb(83, 1, 1);
+    color: white;
+    font-family: "Lucidia-Handwriting", cursive;
+  }
+  
+  h1 {
+    display: flex;
+    justify-content: center;
+  }
+  
+  img {  
+    display: block;
+    justify-content: center;
+    margin: auto;
+  }
+  
+  div {
+    text-align: center;
+  }
+  
+  img .image {
+    height: auto;
+  }
+  
+  a {
+    display: block;
+    text-align: center;
+    color: white;
+  }
